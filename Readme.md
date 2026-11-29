@@ -30,7 +30,6 @@ Pantry_plate_project/
     ├── clean_recipes.csv                            recipe_instruction_cleaning.py (Ryan)
     ├── recipe-ingredients-csv.csv                   cleaned ingredient names (used by engine)
     ├── ingredient_nutrients_per100g_categorized.csv categories (used by engine)
-    ├── <Owen's substitution file>                   ingredient similarity (Owen/Hunter)
     └── substitutions_approved.csv                   clean_substitutions.py
 ```
 
